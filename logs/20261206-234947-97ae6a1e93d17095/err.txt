@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-scdgyn4o\main.py", line 1
+    print(5=7)
+          ^^
+SyntaxError: expression cannot contain assignment, perhaps you meant "=="?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-crctib21\main.py", line 1
+    print(5=7)
+          ^^
+SyntaxError: expression cannot contain assignment, perhaps you meant "=="?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-37_dx7ny\main.py", line 1
+    print(5=7)
+          ^^
+SyntaxError: expression cannot contain assignment, perhaps you meant "=="?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6859odel\main.py", line 1
+    print(5=7)
+          ^^
+SyntaxError: expression cannot contain assignment, perhaps you meant "=="?
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ma1lfvvo\main.py", line 1
+    print(5=7)
+          ^^
+SyntaxError: expression cannot contain assignment, perhaps you meant "=="?
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-emoy7jpa\main.py", line 1
+    print(5=7)
+          ^^
+SyntaxError: expression cannot contain assignment, perhaps you meant "=="?
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-km8cd1t2\main.py", line 1
+    print(5=7)
+          ^^
+SyntaxError: expression cannot contain assignment, perhaps you meant "=="?
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9_rg54ib\main.py", line 1
+    print(5=7)
+          ^^
+SyntaxError: expression cannot contain assignment, perhaps you meant "=="?
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-flleh1j5\main.py", line 1
+    print(5=7)
+          ^^
+SyntaxError: expression cannot contain assignment, perhaps you meant "=="?
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-srb119cv\main.py", line 1
+    print(5=7)
+          ^^
+SyntaxError: expression cannot contain assignment, perhaps you meant "=="?
