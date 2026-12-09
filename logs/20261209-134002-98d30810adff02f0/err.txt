@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q349np7s\main.py", line 1, in <module>
+    d=tuple(map,(int, input().split()))
+TypeError: tuple expected at most 1 argument, got 2
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vkj5xbho\main.py", line 1, in <module>
+    d=tuple(map,(int, input().split()))
+TypeError: tuple expected at most 1 argument, got 2
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kuuobwhb\main.py", line 1, in <module>
+    d=tuple(map,(int, input().split()))
+TypeError: tuple expected at most 1 argument, got 2
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6a9bq6y9\main.py", line 1, in <module>
+    d=tuple(map,(int, input().split()))
+TypeError: tuple expected at most 1 argument, got 2
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zibd7_pl\main.py", line 1, in <module>
+    d=tuple(map,(int, input().split()))
+TypeError: tuple expected at most 1 argument, got 2

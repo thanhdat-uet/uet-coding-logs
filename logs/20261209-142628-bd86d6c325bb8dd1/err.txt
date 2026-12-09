@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5ss7_5c8\main.py", line 1, in <module>
+    t = tuple(map(int, intput().split()))
+                       ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lu6en4xj\main.py", line 1, in <module>
+    t = tuple(map(int, intput().split()))
+                       ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q26c2ir3\main.py", line 1, in <module>
+    t = tuple(map(int, intput().split()))
+                       ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rh429oji\main.py", line 1, in <module>
+    t = tuple(map(int, intput().split()))
+                       ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dz32op6c\main.py", line 1, in <module>
+    t = tuple(map(int, intput().split()))
+                       ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?

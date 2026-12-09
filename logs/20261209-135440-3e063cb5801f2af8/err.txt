@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dxdaf9oo\main.py", line 5, in <module>
+    result=t[k:] + t[:k]
+           ^
+NameError: name 't' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0fhan6gz\main.py", line 5, in <module>
+    result=t[k:] + t[:k]
+           ^
+NameError: name 't' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zh9obhjf\main.py", line 5, in <module>
+    result=t[k:] + t[:k]
+           ^
+NameError: name 't' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bktb47ot\main.py", line 5, in <module>
+    result=t[k:] + t[:k]
+           ^
+NameError: name 't' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xr0i9_6k\main.py", line 5, in <module>
+    result=t[k:] + t[:k]
+           ^
+NameError: name 't' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_v32cd8f\main.py", line 5, in <module>
+    result=t[k:] + t[:k]
+           ^
+NameError: name 't' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1xmpscri\main.py", line 5, in <module>
+    result=t[k:] + t[:k]
+           ^
+NameError: name 't' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-k5u9op9a\main.py", line 5, in <module>
+    result=t[k:] + t[:k]
+           ^
+NameError: name 't' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-noofi2qr\main.py", line 5, in <module>
+    result=t[k:] + t[:k]
+           ^
+NameError: name 't' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1z7eiywl\main.py", line 5, in <module>
+    result=t[k:] + t[:k]
+           ^
+NameError: name 't' is not defined

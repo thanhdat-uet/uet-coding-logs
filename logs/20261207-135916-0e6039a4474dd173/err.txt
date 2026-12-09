@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ygtnw4wu\main.py", line 3, in <module>
+    x, y=map(int, split().input())
+                  ^^^^^
+NameError: name 'split' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-e64dcq2l\main.py", line 3, in <module>
+    x, y=map(int, split().input())
+                  ^^^^^
+NameError: name 'split' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-02ojnuoy\main.py", line 3, in <module>
+    x, y=map(int, split().input())
+                  ^^^^^
+NameError: name 'split' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-irqe4rkd\main.py", line 3, in <module>
+    x, y=map(int, split().input())
+                  ^^^^^
+NameError: name 'split' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-n8fv_9ex\main.py", line 3, in <module>
+    x, y=map(int, split().input())
+                  ^^^^^
+NameError: name 'split' is not defined

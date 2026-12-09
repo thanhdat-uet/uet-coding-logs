@@ -7,5 +7,14 @@
     "timed_out": false,
     "exit_code": 0,
     "error": null
+  },
+  {
+    "run": 2,
+    "start": "2026-12-07T13:33:00.284",
+    "duration_s": 0.053,
+    "timeout_s": 3,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
   }
 ]

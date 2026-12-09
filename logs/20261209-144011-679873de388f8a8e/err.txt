@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zaiq3d8d\main.py", line 7, in <module>
+    d1, d2 = read(), read()
+             ~~~~^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zaiq3d8d\main.py", line 5, in read
+    d[k] = int(v)
+           ~~~^^^
+ValueError: invalid literal for int() with base 10: ''
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hlk_fy_k\main.py", line 7, in <module>
+    d1, d2 = read(), read()
+             ~~~~^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hlk_fy_k\main.py", line 5, in read
+    d[k] = int(v)
+           ~~~^^^
+ValueError: invalid literal for int() with base 10: ''
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w9ql6ee3\main.py", line 7, in <module>
+    d1, d2 = read(), read()
+             ~~~~^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w9ql6ee3\main.py", line 4, in read
+    k, v = p.split(":")
+    ^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7kkpo7z0\main.py", line 7, in <module>
+    d1, d2 = read(), read()
+             ~~~~^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7kkpo7z0\main.py", line 5, in read
+    d[k] = int(v)
+           ~~~^^^
+ValueError: invalid literal for int() with base 10: ''
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-c87z7a_u\main.py", line 7, in <module>
+    d1, d2 = read(), read()
+             ~~~~^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-c87z7a_u\main.py", line 5, in read
+    d[k] = int(v)
+           ~~~^^^
+ValueError: invalid literal for int() with base 10: ''

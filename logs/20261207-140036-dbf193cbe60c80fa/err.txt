@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tbwih0fg\main.py", line 4, in <module>
+    print(hamming_distance(x,y))
+          ~~~~~~~~~~~~~~~~^^^^^
+TypeError: hamming_distance() takes 0 positional arguments but 2 were given
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-105nobtp\main.py", line 4, in <module>
+    print(hamming_distance(x,y))
+          ~~~~~~~~~~~~~~~~^^^^^
+TypeError: hamming_distance() takes 0 positional arguments but 2 were given
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2r9mqhkg\main.py", line 4, in <module>
+    print(hamming_distance(x,y))
+          ~~~~~~~~~~~~~~~~^^^^^
+TypeError: hamming_distance() takes 0 positional arguments but 2 were given
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q3qt78h4\main.py", line 4, in <module>
+    print(hamming_distance(x,y))
+          ~~~~~~~~~~~~~~~~^^^^^
+TypeError: hamming_distance() takes 0 positional arguments but 2 were given
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bofkdkzs\main.py", line 4, in <module>
+    print(hamming_distance(x,y))
+          ~~~~~~~~~~~~~~~~^^^^^
+TypeError: hamming_distance() takes 0 positional arguments but 2 were given

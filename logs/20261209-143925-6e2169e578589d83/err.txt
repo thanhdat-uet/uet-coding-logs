@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gadhcogp\main.py", line 3
+    for p in input().split()
+                            ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4ce2d_xp\main.py", line 3
+    for p in input().split()
+                            ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5ce8hc3y\main.py", line 3
+    for p in input().split()
+                            ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vy8ny_9c\main.py", line 3
+    for p in input().split()
+                            ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z494v_bt\main.py", line 3
+    for p in input().split()
+                            ^
+SyntaxError: expected ':'

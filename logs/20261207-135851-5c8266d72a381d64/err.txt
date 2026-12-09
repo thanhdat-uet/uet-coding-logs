@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cegvchnw\main.py", line 3, in <module>
+    x, y=map(int, int().input())
+                  ^^^^^^^^^^^
+AttributeError: 'int' object has no attribute 'input'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1ghti4by\main.py", line 3, in <module>
+    x, y=map(int, int().input())
+                  ^^^^^^^^^^^
+AttributeError: 'int' object has no attribute 'input'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0kns82ku\main.py", line 3, in <module>
+    x, y=map(int, int().input())
+                  ^^^^^^^^^^^
+AttributeError: 'int' object has no attribute 'input'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-t9f2s_19\main.py", line 3, in <module>
+    x, y=map(int, int().input())
+                  ^^^^^^^^^^^
+AttributeError: 'int' object has no attribute 'input'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ixaqqmgn\main.py", line 3, in <module>
+    x, y=map(int, int().input())
+                  ^^^^^^^^^^^
+AttributeError: 'int' object has no attribute 'input'

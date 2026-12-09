@@ -1,0 +1,5 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9qqn4rsl\main.py", line 1, in <module>
+    t = tuple(map(int, input().split()))
+ValueError: invalid literal for int() with base 10: 'a'

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6b1m7cui\main.py", line 1
+    t = tuple((input().split())
+             ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8nz3zl41\main.py", line 1
+    t = tuple((input().split())
+             ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dvgsi5v4\main.py", line 1
+    t = tuple((input().split())
+             ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fq_i_c4v\main.py", line 1
+    t = tuple((input().split())
+             ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ke4kevr1\main.py", line 1
+    t = tuple((input().split())
+             ^
+SyntaxError: '(' was never closed

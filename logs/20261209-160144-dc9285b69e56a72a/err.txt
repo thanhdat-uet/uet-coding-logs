@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_lpa1_gf\main.py", line 8
+    result.sort(key=lambda p ; p[0])
+                             ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5vg1ampe\main.py", line 8
+    result.sort(key=lambda p ; p[0])
+                             ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kuyre5un\main.py", line 8
+    result.sort(key=lambda p ; p[0])
+                             ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6ugmtyjt\main.py", line 8
+    result.sort(key=lambda p ; p[0])
+                             ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i__rv8b9\main.py", line 8
+    result.sort(key=lambda p ; p[0])
+                             ^
+SyntaxError: invalid syntax

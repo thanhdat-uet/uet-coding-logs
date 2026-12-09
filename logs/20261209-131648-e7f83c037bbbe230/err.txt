@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fqyinzr_\main.py", line 1, in <module>
+    thanhdat = list(map(int, intput().split()))
+                             ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x6ndhcny\main.py", line 1, in <module>
+    thanhdat = list(map(int, intput().split()))
+                             ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dm7et4dt\main.py", line 1, in <module>
+    thanhdat = list(map(int, intput().split()))
+                             ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wqc4swqz\main.py", line 1, in <module>
+    thanhdat = list(map(int, intput().split()))
+                             ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ei45ykul\main.py", line 1, in <module>
+    thanhdat = list(map(int, intput().split()))
+                             ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?

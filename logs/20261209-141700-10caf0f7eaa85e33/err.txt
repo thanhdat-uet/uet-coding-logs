@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3yfjw5yr\main.py", line 5, in <module>
+    result['positives']+=1
+    ~~~~~~^^^^^^^^^^^^^
+KeyError: 'positives'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-482erpcx\main.py", line 5, in <module>
+    result['positives']+=1
+    ~~~~~~^^^^^^^^^^^^^
+KeyError: 'positives'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dw6qi5qs\main.py", line 5, in <module>
+    result['positives']+=1
+    ~~~~~~^^^^^^^^^^^^^
+KeyError: 'positives'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-naph48xy\main.py", line 5, in <module>
+    result['positives']+=1
+    ~~~~~~^^^^^^^^^^^^^
+KeyError: 'positives'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4z2u_qqw\main.py", line 5, in <module>
+    result['positives']+=1
+    ~~~~~~^^^^^^^^^^^^^
+KeyError: 'positives'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-men156x9\main.py", line 5, in <module>
+    result['positives']+=1
+    ~~~~~~^^^^^^^^^^^^^
+KeyError: 'positives'

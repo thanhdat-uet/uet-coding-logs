@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-22r6sw7o\main.py", line 1, in <module>
+    numbers = list(map(int, intput().split()))
+                            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xywm_glm\main.py", line 1, in <module>
+    numbers = list(map(int, intput().split()))
+                            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-btw851c3\main.py", line 1, in <module>
+    numbers = list(map(int, intput().split()))
+                            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1jjptvor\main.py", line 1, in <module>
+    numbers = list(map(int, intput().split()))
+                            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-46k3slrv\main.py", line 1, in <module>
+    numbers = list(map(int, intput().split()))
+                            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?

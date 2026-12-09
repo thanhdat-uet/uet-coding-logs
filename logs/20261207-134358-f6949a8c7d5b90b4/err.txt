@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-blsbtfz9\main.py", line 1, in <module>
+    fff
+NameError: name 'fff' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9wmqx0tm\main.py", line 1, in <module>
+    fff
+NameError: name 'fff' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yccnl_d_\main.py", line 1, in <module>
+    fff
+NameError: name 'fff' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-f6mgcr8o\main.py", line 1, in <module>
+    fff
+NameError: name 'fff' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mn9v0n91\main.py", line 1, in <module>
+    fff
+NameError: name 'fff' is not defined
